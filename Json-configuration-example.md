@@ -1,4 +1,4 @@
-Here you can find an example json configuration file to be used with domoticPi service: there is an input button, some mqtt output switches and a programmed event to bind the input value to some outputs' state.
+Here you can find an example json configuration file to be used with domoticPi service: there is an input button, some mqtt output switches and a programmed event to bind the input value to some outputs' state; in 'comms' array the mqtt communication interface used by mqtt modules has been configured; in 'homekit' attribute Apple HomeKit password is specified, this will enable the HomeKit integration of configured modules.
 
 ```JSON
 {
