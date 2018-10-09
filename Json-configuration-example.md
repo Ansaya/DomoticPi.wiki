@@ -1,6 +1,6 @@
 Here you can find an example json configuration file to be used with domoticPi service: there is an input button, some mqtt output switches and a programmed event to bind the input value to some outputs' state.
 
-```json
+```JSON
 {
   "id": "node57",
   "name": "Flow3r House",
