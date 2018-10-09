@@ -1,5 +1,3 @@
-# DomoticPi library
-
 The library is compiled by default both as static and dynamic library and installed under _/usr/local/lib_ along with its header files under _/usr/local/include/domoticPi_ and registered in ld cache. 
 
 Integrating domoticPi with your own code let you exploit dynamic configuration features not yet available from systemd service, enables the developer in a deeper control on hardware triggered events and in better exception handling.
