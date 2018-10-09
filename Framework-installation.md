@@ -1,5 +1,3 @@
-# Framework installation
-
 Installing domoticPi library and service is as simple as running the “install.sh” bash script you can find in repository root directory: it will take care of all dependencies installation and domoticPi compilation stuff for you.
 
 ## What is installed on your system
