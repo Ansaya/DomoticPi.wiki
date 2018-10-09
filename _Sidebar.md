@@ -19,3 +19,4 @@
 * [HomeKit integration]()
 
 ## [Service](https://github.com/Ansaya/DomoticPi/wiki/DomoticPi-Service)
+* [Example configuration](https://github.com/Ansaya/DomoticPi/wiki/Json-configuration-example)
