@@ -1,7 +1,7 @@
-# [Home](https://github.com/Ansaya/DomoticPi/wiki)
-[Framework installation](https://github.com/Ansaya/DomoticPi/wiki/Framework-installation)
+## [Home](https://github.com/Ansaya/DomoticPi/wiki)
+* [Framework installation](https://github.com/Ansaya/DomoticPi/wiki/Framework-installation)
 
-# Library
+## Library
 
 
-# Service
+## Service
